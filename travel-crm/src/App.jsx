@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import Login from "./pages/Login";
 import Home from "./pages/Home";
 import Packages from "./pages/Packages";
@@ -23,7 +23,7 @@ function App() {
   const isLoggedIn = localStorage.getItem("isLoggedIn");
 
   return (
-    <BrowserRouter>
+    <>
       {isLoggedIn && <Navbar />}
       <Routes>
         <Route path="/" element={<Login />} />
@@ -47,7 +47,7 @@ function App() {
       <ChatBot />
        <SocialBar />
       <Footer />
-    </BrowserRouter>
+  </>
   );
 }
 

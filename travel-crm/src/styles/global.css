@@ -7,10 +7,12 @@ body {
   margin: 0;
   font-family: "Segoe UI", Arial, sans-serif;
   background-color: #f4f6f8;
+  /* width: 200%; */
 }
 
 .container {
-  max-width: 1000px;
+  max-width: 1000%;
+  width: 100%;
   margin: auto;
   background: #fff;
   padding: 25px;

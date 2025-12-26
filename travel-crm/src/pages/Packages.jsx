@@ -8,8 +8,7 @@ function Packages() {
       id: 1,
       name: "Goa Beach Escape",
       price: 15000,
-      image:
-        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
       duration: "4 Days / 3 Nights",
       highlights: ["Beaches", "Cruise", "Water Sports"]
     },
@@ -17,8 +16,7 @@ function Packages() {
       id: 2,
       name: "Manali Mountain Retreat",
       price: 18000,
-      image:
-        "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
       duration: "5 Days / 4 Nights",
       highlights: ["Snow View", "Adventure", "Hill Stay"]
     },
@@ -26,10 +24,81 @@ function Packages() {
       id: 3,
       name: "Kerala Backwaters",
       price: 20000,
-      image:
-        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
       duration: "6 Days / 5 Nights",
       highlights: ["Houseboat", "Nature", "Ayurveda"]
+    },
+    {
+      id: 4,
+      name: "Kashmir Paradise Tour",
+      price: 25000,
+      image: "https://images.unsplash.com/photo-1548013146-72479768bada",
+      duration: "6 Days / 5 Nights",
+      highlights: ["Dal Lake", "Snow Peaks", "Shikara Ride"]
+    },
+    {
+      id: 5,
+      name: "Rajasthan Heritage Tour",
+      price: 22000,
+      image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da",
+      duration: "7 Days / 6 Nights",
+      highlights: ["Forts", "Desert Safari", "Culture"]
+    },
+    {
+      id: 6,
+      name: "Ladakh Bike Expedition",
+      price: 35000,
+      image: "https://images.unsplash.com/photo-1593693397690-362cb9666fc2",
+      duration: "8 Days / 7 Nights",
+      highlights: ["Bike Ride", "High Passes", "Adventure"]
+    },
+    {
+      id: 7,
+      name: "Andaman Island Holiday",
+      price: 28000,
+      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21",
+      duration: "5 Days / 4 Nights",
+      highlights: ["Island", "Snorkeling", "Beach Resort"]
+    },
+    {
+      id: 8,
+      name: "Dubai City & Desert Safari",
+      price: 45000,
+      image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+      duration: "5 Days / 4 Nights",
+      highlights: ["Burj Khalifa", "Desert Safari", "Luxury"]
+    },
+    {
+      id: 9,
+      name: "Bali Honeymoon Package",
+      price: 55000,
+      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21",
+      duration: "6 Days / 5 Nights",
+      highlights: ["Romantic", "Resorts", "Private Villa"]
+    },
+    {
+      id: 10,
+      name: "Char Dham Yatra",
+      price: 30000,
+      image: "https://images.unsplash.com/photo-1600353065533-1aa93a6b1f91",
+      duration: "10 Days / 9 Nights",
+      highlights: ["Spiritual", "Pilgrimage", "Holy Temples"]
+    },
+    {
+      id: 11,
+      name: "Corporate Offsite – Goa",
+      price: 20000,
+      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21",
+      duration: "3 Days / 2 Nights",
+      highlights: ["Team Building", "Luxury Stay", "Conference"]
+    },
+    {
+      id: 12,
+      name: "Singapore–Malaysia Combo",
+      price: 60000,
+      image: "https://images.unsplash.com/photo-1508057198894-247b23fe5ade",
+      duration: "7 Days / 6 Nights",
+      highlights: ["City Tour", "Universal Studios", "Shopping"]
     }
   ];
 
